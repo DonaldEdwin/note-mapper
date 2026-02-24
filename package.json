@@ -1,0 +1,19 @@
+{
+  "name": "note-mapper",
+  "version": "1.0.0",
+  "description": "Map guitar notes from note-listener to scale degrees, intervals and game actions",
+  "main": "index.js",
+  "exports": {
+        ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["guitar", "music", "pitch", "scale", "interval", "game-controller"],
+  "author": "Donald Edwin",
+  "license": "MIT",
+  "type": "module",
+  "peerDependencies": {
+    "note-listener": "*"
+  }
+}
